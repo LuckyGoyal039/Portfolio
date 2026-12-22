@@ -35,7 +35,7 @@ export function ProjectCard({ title, description, tags, link }: Props) {
       <div className="hidden font-mono text-xs underline print:block">
         {link?.replace("https://", "").replace("www.", "").replace(/\/$/, "")}
       </div>
-      <p className="mt-2 text-pretty text-sm leading-relaxed text-muted-foreground">
+      <p className="mt-2 text-pretty text-sm leading-relaxed text-foreground/85">
         {description}
       </p>
       <div className="mt-auto flex flex-wrap gap-1 pt-4">

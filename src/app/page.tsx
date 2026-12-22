@@ -60,11 +60,11 @@ function Background() {
 
 export default function Page() {
   return (
-    <main className="relative mx-auto w-full scroll-my-12 overflow-hidden p-4 pb-24 md:p-16 print:p-12">
+    <main className="relative mx-auto w-full scroll-my-12 overflow-hidden px-4 py-8 pb-24 sm:px-6 md:py-14 print:p-12">
       <Background />
       <SpotlightTracker />
 
-      <div className="mx-auto w-full max-w-3xl space-y-14 print:space-y-6">
+      <div className="mx-auto w-full max-w-4xl space-y-14 print:space-y-6">
         {/* ---------- Hero ---------- */}
         <Reveal
           as="section"
@@ -78,7 +78,7 @@ export default function Page() {
             <p className="h-6 font-mono text-base text-foreground/90 sm:text-lg">
               <Typewriter words={RESUME_DATA.roles} />
             </p>
-            <p className="max-w-lg text-pretty text-sm text-muted-foreground">
+            <p className="max-w-lg text-pretty text-sm text-foreground/85">
               {RESUME_DATA.about}.
             </p>
             <p className="font-mono text-xs text-muted-foreground">
@@ -181,7 +181,7 @@ export default function Page() {
         {/* ---------- About ---------- */}
         <Reveal as="section" className="space-y-4">
           <SectionHeading index="01" title="About" />
-          <p className="text-pretty leading-relaxed text-muted-foreground">
+          <p className="text-pretty leading-relaxed text-foreground/90">
             {RESUME_DATA.summary}
           </p>
         </Reveal>
@@ -241,7 +241,7 @@ export default function Page() {
                       {work.start} – {work.end}
                     </span>
                   </div>
-                  <ul className="mt-4 space-y-2 text-sm leading-relaxed text-muted-foreground">
+                  <ul className="mt-4 space-y-2 text-sm leading-relaxed text-foreground/85">
                     {work.highlights.map((point) => (
                       <li key={point} className="flex gap-2">
                         <span className="mt-2 size-1 shrink-0 rounded-full bg-[hsl(var(--brand-2))]" />
@@ -295,7 +295,7 @@ export default function Page() {
                   <p className="mt-1 font-mono text-xs text-muted-foreground">
                     {item.tagline}
                   </p>
-                  <ul className="mt-4 space-y-3 text-sm leading-relaxed text-muted-foreground">
+                  <ul className="mt-4 space-y-3 text-sm leading-relaxed text-foreground/85">
                     {item.highlights.map((h) => (
                       <li key={h.text} className="flex gap-2">
                         <span className="mt-2 size-1 shrink-0 rounded-full bg-[hsl(var(--brand-3))]" />
