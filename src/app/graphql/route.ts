@@ -33,6 +33,8 @@ const typeDefs = `#graphql
     start: String!
     end: String!
     description: String!
+    highlights: [String!]!
+    tech: [String!]!
   }
 
   type Link {
