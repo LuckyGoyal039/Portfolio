@@ -24,17 +24,11 @@ export const metadata: Metadata = {
   description: RESUME_DATA.summary,
 };
 
-function SectionHeading({ index, title }: { index: string; title: string }) {
+function SectionHeading({ title }: { title: string }) {
   return (
-    <h2 className="flex items-baseline gap-x-3 text-xl font-bold">
-      <span className="font-mono text-xs font-medium text-muted-foreground">
-        {index}
-      </span>
-      {/* The bar sits under the title only, aligned with its first letter. */}
-      <span className="inline-flex flex-col gap-y-2">
-        {title}
-        <span className="heading-bar h-[3px] w-10 rounded-full bg-gradient-to-r from-[hsl(var(--brand-1))] via-[hsl(var(--brand-2))] to-[hsl(var(--brand-3))] print:hidden" />
-      </span>
+    <h2 className="inline-flex flex-col gap-y-2 text-xl font-bold">
+      {title}
+      <span className="heading-bar h-[3px] w-10 rounded-full bg-gradient-to-r from-[hsl(var(--brand-1))] via-[hsl(var(--brand-2))] to-[hsl(var(--brand-3))] print:hidden" />
     </h2>
   );
 }
@@ -181,7 +175,7 @@ export default function Page() {
 
         {/* ---------- About ---------- */}
         <Reveal as="section" className="space-y-4">
-          <SectionHeading index="01" title="About" />
+          <SectionHeading title="About" />
           <p className="text-pretty leading-relaxed text-foreground/90">
             {RESUME_DATA.summary}
           </p>
@@ -190,7 +184,7 @@ export default function Page() {
         {/* ---------- Experience ---------- */}
         <section className="space-y-6">
           <Reveal>
-            <SectionHeading index="02" title="Experience" />
+            <SectionHeading title="Experience" />
           </Reveal>
           <ol className="relative space-y-6 border-l border-border pl-6 print:border-0 print:pl-0">
             {RESUME_DATA.work.map((work, i) => (
@@ -271,7 +265,7 @@ export default function Page() {
         {/* ---------- Shipped / open source ---------- */}
         <section className="space-y-6">
           <Reveal>
-            <SectionHeading index="03" title="Open Source & Shipped" />
+            <SectionHeading title="Open Source & Shipped" />
           </Reveal>
           <div className="grid gap-4 md:grid-cols-2">
             {RESUME_DATA.shipped.map((item, i) => (
@@ -337,7 +331,7 @@ export default function Page() {
 
         {/* ---------- Skills ---------- */}
         <Reveal as="section" className="space-y-5">
-          <SectionHeading index="04" title="Skills" />
+          <SectionHeading title="Skills" />
           <div className="space-y-3">
             {RESUME_DATA.skillGroups.map((group, g) => (
               <div
@@ -366,7 +360,7 @@ export default function Page() {
         {/* ---------- Projects ---------- */}
         <section className="print-force-new-page scroll-mb-16 space-y-6">
           <Reveal>
-            <SectionHeading index="05" title="Side Projects" />
+            <SectionHeading title="Side Projects" />
           </Reveal>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 print:grid-cols-3 print:gap-2">
             {RESUME_DATA.projects.map((project, i) => (
@@ -388,7 +382,7 @@ export default function Page() {
 
         {/* ---------- Education ---------- */}
         <Reveal as="section" className="space-y-5">
-          <SectionHeading index="06" title="Education" />
+          <SectionHeading title="Education" />
           {RESUME_DATA.education.map((education) => (
             <article
               key={education.school}
