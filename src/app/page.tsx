@@ -26,15 +26,16 @@ export const metadata: Metadata = {
 
 function SectionHeading({ index, title }: { index: string; title: string }) {
   return (
-    <div className="space-y-2">
-      <h2 className="flex items-baseline gap-x-3 text-xl font-bold">
-        <span className="font-mono text-xs font-medium text-muted-foreground">
-          {index}
-        </span>
+    <h2 className="flex items-baseline gap-x-3 text-xl font-bold">
+      <span className="font-mono text-xs font-medium text-muted-foreground">
+        {index}
+      </span>
+      {/* The bar sits under the title only, aligned with its first letter. */}
+      <span className="inline-flex flex-col gap-y-2">
         {title}
-      </h2>
-      <div className="heading-bar h-0.5 w-16 rounded-full bg-gradient-to-r from-[hsl(var(--brand-1))] via-[hsl(var(--brand-2))] to-[hsl(var(--brand-3))] print:hidden" />
-    </div>
+        <span className="heading-bar h-[3px] w-10 rounded-full bg-gradient-to-r from-[hsl(var(--brand-1))] via-[hsl(var(--brand-2))] to-[hsl(var(--brand-3))] print:hidden" />
+      </span>
+    </h2>
   );
 }
 
