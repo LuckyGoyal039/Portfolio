@@ -41,8 +41,8 @@ export class Work {
   @Field(() => String)
   company: string;
 
-  @Field(() => String)
-  link: string;
+  @Field(() => String, { nullable: true })
+  link?: string;
 
   @Field(() => [String])
   badges: string[];

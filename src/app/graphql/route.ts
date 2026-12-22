@@ -27,7 +27,7 @@ const typeDefs = `#graphql
 
   type Work {
     company: String!
-    link: String!
+    link: String
     badges: [String!]!
     title: String!
     start: String!
