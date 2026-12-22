@@ -58,8 +58,6 @@ function Background() {
 }
 
 export default function Page() {
-  const currentRole = RESUME_DATA.work[0];
-
   return (
     <main className="relative mx-auto w-full scroll-my-12 overflow-hidden p-4 pb-24 md:p-16 print:p-12">
       <Background />
@@ -72,10 +70,6 @@ export default function Page() {
           className="flex flex-col-reverse gap-8 sm:flex-row sm:items-center sm:justify-between"
         >
           <div className="flex-1 space-y-3">
-            <div className="inline-flex items-center gap-2 rounded-full border bg-background/60 px-3 py-1 font-mono text-xs text-muted-foreground backdrop-blur print:hidden">
-              <span className="pulse-dot size-2 rounded-full bg-emerald-500" />
-              Currently building AI at {currentRole.company}
-            </div>
             <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl">
               Hi, I&apos;m{" "}
               <span className="text-gradient">{RESUME_DATA.name}</span>
