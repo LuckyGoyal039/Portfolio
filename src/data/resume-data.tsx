@@ -1,4 +1,3 @@
-import { CDGOLogo, ClevertechLogo, ParabolLogo } from "@/images/logos";
 import { GitHubIcon, LinkedInIcon, XIcon } from "@/components/icons";
 
 export const RESUME_DATA = {
@@ -64,7 +63,6 @@ export const RESUME_DATA = {
       company: "Dots by Ooloi Labs",
       badges: ["Remote"],
       title: "Software Engineer",
-      logo: ParabolLogo,
       start: "Nov 2025",
       end: "Present",
       description:
@@ -90,7 +88,6 @@ export const RESUME_DATA = {
       link: "https://districtd.co.in/",
       badges: ["Onsite", "Noida"],
       title: "Software Development Engineer",
-      logo: ParabolLogo,
       start: "Aug 2023",
       end: "Oct 2025",
       description:
@@ -108,7 +105,6 @@ export const RESUME_DATA = {
       link: "https://adanidigitallabs.com/",
       badges: ["Onsite", "Gurugram"],
       title: "Software Developer",
-      logo: ClevertechLogo,
       start: "Jul 2022",
       end: "Jul 2023",
       description:
@@ -217,7 +213,6 @@ export const RESUME_DATA = {
         label: "clipcart-murex.vercel.app",
         href: "https://clipcart-murex.vercel.app/",
       },
-      logo: CDGOLogo,
     },
     {
       title: "Quizzr",
@@ -228,7 +223,6 @@ export const RESUME_DATA = {
         label: "quizrr-jee-eight.vercel.app",
         href: "https://quizrr-jee-eight.vercel.app",
       },
-      logo: CDGOLogo,
     },
     {
       title: "UI Forge",
@@ -239,7 +233,6 @@ export const RESUME_DATA = {
         label: "luckygoyal039.github.io/UIForge",
         href: "https://luckygoyal039.github.io/UIForge/",
       },
-      logo: CDGOLogo,
     },
     {
       title: "Gathor Town",
@@ -253,7 +246,6 @@ export const RESUME_DATA = {
       ],
       description:
         "A real-time virtual meeting space where teams create rooms, control access with sign-up and sign-in, and run events together.",
-      logo: CDGOLogo,
     },
     {
       title: "Probodevx",
@@ -264,7 +256,6 @@ export const RESUME_DATA = {
         label: "GitHub",
         href: "https://github.com/LuckyGoyal039/probodevx",
       },
-      logo: CDGOLogo,
     },
   ],
 } as const;
