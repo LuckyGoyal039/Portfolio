@@ -205,7 +205,7 @@ export const RESUME_DATA = {
     {
       title: "StreetFast",
       tagline:
-        "Ride-hailing, parcel and food-delivery platform · rider and driver apps for iOS and Android",
+        "Ride-hailing, parcel and food-delivery platform · rider and driver apps live on the App Store and Google Play",
       highlights: [
         {
           text: "Built the rider and driver React Native apps end to end: OTP sign-in, pickup and drop search, ride booking, driver matching and live trips, plus step-by-step driver KYC onboarding.",

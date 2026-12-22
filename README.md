@@ -22,7 +22,7 @@ Software Engineer at **Dots by Ooloi Labs**, building conversational AI for qual
 
 - **[Twenty CRM](https://github.com/twentyhq/twenty)** (46k+ ★): fixes to the workflow editor, nested filters and currency precision.
 - **StreetTak:** live auctions with real-time bidding, parental controls, and a story studio for a funded social commerce startup in Canada.
-- **StreetFast:** rider and driver apps for a ride-hailing, parcel and food-delivery platform, plus StreetFast Family, which lets parents manage rides for teens and seniors.
+- **StreetFast:** rider and driver apps (live on the App Store and Google Play) for a ride-hailing, parcel and food-delivery platform, plus StreetFast Family, which lets parents manage rides for teens and seniors.
 - **[Clipcart](https://clipcart-murex.vercel.app/):** an AI image and video studio that keeps a person's face consistent across generations.
 
 ## Tech I work with
