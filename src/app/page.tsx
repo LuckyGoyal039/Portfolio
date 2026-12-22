@@ -4,6 +4,7 @@ import { CommandMenu } from "@/components/command-menu";
 import { Metadata } from "next";
 import {
   ArrowUpRightIcon,
+  DownloadIcon,
   GitPullRequestIcon,
   GlobeIcon,
   MailIcon,
@@ -416,16 +417,29 @@ export default function Page() {
               Whether it&apos;s an AI feature, a real-time product or a tricky
               backend, I&apos;d love to hear what you&apos;re working on.
             </p>
-            <Button
-              asChild
-              className="group mt-5 gap-1.5 rounded-full bg-gradient-to-r from-[hsl(var(--brand-1))] to-[hsl(var(--brand-2))] text-white shadow-lg shadow-[hsl(var(--brand-2)/0.3)] transition-transform hover:-translate-y-0.5"
-            >
-              <a href={`mailto:${RESUME_DATA.contact.email}`}>
-                <MailIcon className="size-4" />
-                {RESUME_DATA.contact.email}
-                <ArrowUpRightIcon className="size-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-              </a>
-            </Button>
+            <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
+              <Button
+                asChild
+                className="group gap-1.5 rounded-full bg-gradient-to-r from-[hsl(var(--brand-1))] to-[hsl(var(--brand-2))] text-white shadow-lg shadow-[hsl(var(--brand-2)/0.3)] transition-transform hover:-translate-y-0.5"
+              >
+                <a href={`mailto:${RESUME_DATA.contact.email}`}>
+                  <MailIcon className="size-4" />
+                  {RESUME_DATA.contact.email}
+                  <ArrowUpRightIcon className="size-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                </a>
+              </Button>
+              <Button
+                asChild
+                variant="outline"
+                className="group gap-1.5 rounded-full bg-background/60 transition-transform hover:-translate-y-0.5"
+              >
+                {/* Relative path so it also works under the GitHub Pages basePath. */}
+                <a href={RESUME_DATA.resumeUrl} download>
+                  <DownloadIcon className="size-4 transition-transform group-hover:translate-y-0.5" />
+                  Download resume
+                </a>
+              </Button>
+            </div>
           </div>
         </Reveal>
       </div>

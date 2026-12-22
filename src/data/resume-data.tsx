@@ -28,6 +28,8 @@ export const RESUME_DATA = {
   ],
   avatarUrl: "https://avatars.githubusercontent.com/u/74194341?s=400",
   personalWebsiteUrl: "https://github.com/LuckyGoyal039",
+  // Lives in /public. Relative so it resolves under the GitHub Pages basePath.
+  resumeUrl: "Lucky_Goyal_Resume.pdf",
   contact: {
     email: "luckygoyalconnect@gmail.com",
     tel: "+918882174408",
