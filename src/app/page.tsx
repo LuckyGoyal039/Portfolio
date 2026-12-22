@@ -90,7 +90,7 @@ export default function Page() {
             <div className="flex flex-wrap gap-2 pt-1 print:hidden">
               <Button
                 asChild
-                className="group gap-1.5 rounded-full bg-gradient-to-r from-[hsl(var(--brand-1))] to-[hsl(var(--brand-2))] text-white dark:text-zinc-950 shadow-lg shadow-[hsl(var(--brand-2)/0.3)] transition-transform hover:-translate-y-0.5"
+                className="group gap-1.5 rounded-full bg-gradient-to-r from-[hsl(var(--brand-1))] to-[hsl(var(--brand-2))] text-white shadow-lg shadow-[hsl(var(--brand-2)/0.3)] transition-transform hover:-translate-y-0.5 dark:text-zinc-950"
               >
                 <a href={`mailto:${RESUME_DATA.contact.email}`}>
                   <MailIcon className="size-4" />
@@ -269,7 +269,11 @@ export default function Page() {
           </Reveal>
           <div className="grid gap-4 md:grid-cols-2">
             {RESUME_DATA.shipped.map((item, i) => (
-              <Reveal key={item.title} delay={i * 100}>
+              <Reveal
+                key={item.title}
+                delay={i * 100}
+                className="md:last:odd:col-span-2"
+              >
                 <article className="spotlight flex h-full flex-col rounded-xl border bg-background/60 p-5 backdrop-blur">
                   <h3 className="flex items-center gap-1.5 font-semibold">
                     <SparklesIcon className="size-4 text-[hsl(var(--brand-2))]" />
@@ -415,7 +419,7 @@ export default function Page() {
             <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
               <Button
                 asChild
-                className="group gap-1.5 rounded-full bg-gradient-to-r from-[hsl(var(--brand-1))] to-[hsl(var(--brand-2))] text-white dark:text-zinc-950 shadow-lg shadow-[hsl(var(--brand-2)/0.3)] transition-transform hover:-translate-y-0.5"
+                className="group gap-1.5 rounded-full bg-gradient-to-r from-[hsl(var(--brand-1))] to-[hsl(var(--brand-2))] text-white shadow-lg shadow-[hsl(var(--brand-2)/0.3)] transition-transform hover:-translate-y-0.5 dark:text-zinc-950"
               >
                 <a href={`mailto:${RESUME_DATA.contact.email}`}>
                   <MailIcon className="size-4" />

@@ -202,6 +202,33 @@ export const RESUME_DATA = {
       ],
       techStack: ["React", "React Native", "Node.js", "Real-time"],
     },
+    {
+      title: "StreetFast",
+      tagline:
+        "Ride-hailing, parcel and food-delivery platform · rider and driver apps for iOS and Android",
+      highlights: [
+        {
+          text: "Built the rider and driver React Native apps end to end: OTP sign-in, pickup and drop search, ride booking, driver matching and live trips, plus step-by-step driver KYC onboarding.",
+        },
+        {
+          text: "Shipped parcel and food-order delivery with photo proof, PIN-verified drop-off, vouchers and checkout, and live courier tracking over MQTT.",
+        },
+        {
+          text: "Designed and built StreetFast Family across the backend and both apps: parents invite teens and seniors, set weekly spending limits enforced on the server and follow their rides live, while drivers see a Teen or Senior badge with safety rules.",
+        },
+        {
+          text: "Worked full stack on the Fastify and gRPC microservices backend: order and parcel services, promo codes and hardened refunds.",
+        },
+      ],
+      techStack: [
+        "React Native",
+        "TypeScript",
+        "Node.js",
+        "gRPC",
+        "MongoDB",
+        "MQTT",
+      ],
+    },
   ],
   projects: [
     {
