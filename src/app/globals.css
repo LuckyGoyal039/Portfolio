@@ -36,32 +36,32 @@
   }
 
   .dark {
-    --background: 224 71.4% 4.1%;
+    --background: 240 6% 6%;
     --foreground: 210 20% 98%;
 
-    --card: 224 71.4% 4.1%;
+    --card: 240 6% 6%;
     --card-foreground: 210 20% 98%;
 
-    --popover: 224 71.4% 4.1%;
+    --popover: 240 6% 6%;
     --popover-foreground: 210 20% 98%;
 
     --primary: 210 20% 98%;
     --primary-foreground: 220.9 39.3% 11%;
 
-    --secondary: 215 27.9% 16.9%;
+    --secondary: 240 4% 15%;
     --secondary-foreground: 210 20% 98%;
 
-    --muted: 215 27.9% 16.9%;
-    --muted-foreground: 214 25% 80%;
+    --muted: 240 4% 15%;
+    --muted-foreground: 240 5% 80%;
 
-    --accent: 215 27.9% 16.9%;
+    --accent: 240 4% 15%;
     --accent-foreground: 210 20% 98%;
 
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 210 20% 98%;
 
-    --border: 215 27.9% 16.9%;
-    --input: 215 27.9% 16.9%;
+    --border: 240 4% 15%;
+    --input: 240 4% 15%;
     --ring: 216 12.2% 83.9%;
   }
 }
@@ -81,14 +81,14 @@
 
 /* ---------- Brand accents ---------- */
 :root {
-  --brand-1: 243 75% 59%; /* indigo */
-  --brand-2: 271 81% 56%; /* violet */
-  --brand-3: 189 94% 43%; /* cyan */
+  --brand-1: 161 94% 30%; /* emerald */
+  --brand-2: 142 72% 29%; /* green */
+  --brand-3: 173 80% 32%; /* teal */
 }
 .dark {
-  --brand-1: 234 89% 74%;
-  --brand-2: 270 95% 75%;
-  --brand-3: 187 92% 69%;
+  --brand-1: 158 64% 52%;
+  --brand-2: 142 69% 58%;
+  --brand-3: 172 66% 50%;
 }
 
 .text-gradient {

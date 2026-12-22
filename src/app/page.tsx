@@ -96,7 +96,7 @@ export default function Page() {
             <div className="flex flex-wrap gap-2 pt-1 print:hidden">
               <Button
                 asChild
-                className="group gap-1.5 rounded-full bg-gradient-to-r from-[hsl(var(--brand-1))] to-[hsl(var(--brand-2))] text-white shadow-lg shadow-[hsl(var(--brand-2)/0.3)] transition-transform hover:-translate-y-0.5"
+                className="group gap-1.5 rounded-full bg-gradient-to-r from-[hsl(var(--brand-1))] to-[hsl(var(--brand-2))] text-white dark:text-zinc-950 shadow-lg shadow-[hsl(var(--brand-2)/0.3)] transition-transform hover:-translate-y-0.5"
               >
                 <a href={`mailto:${RESUME_DATA.contact.email}`}>
                   <MailIcon className="size-4" />
@@ -421,7 +421,7 @@ export default function Page() {
             <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
               <Button
                 asChild
-                className="group gap-1.5 rounded-full bg-gradient-to-r from-[hsl(var(--brand-1))] to-[hsl(var(--brand-2))] text-white shadow-lg shadow-[hsl(var(--brand-2)/0.3)] transition-transform hover:-translate-y-0.5"
+                className="group gap-1.5 rounded-full bg-gradient-to-r from-[hsl(var(--brand-1))] to-[hsl(var(--brand-2))] text-white dark:text-zinc-950 shadow-lg shadow-[hsl(var(--brand-2)/0.3)] transition-transform hover:-translate-y-0.5"
               >
                 <a href={`mailto:${RESUME_DATA.contact.email}`}>
                   <MailIcon className="size-4" />
